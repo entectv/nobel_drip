@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Noble Drip - The Digital Infrastructure of the Egyptian Coffee Market">
+    <title>Noble Drip | Futuristic Coffee Marketplace</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animation"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-brand">☕ Noble Drip</div>
+        <ul class="navbar-nav">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#marketplace">Marketplace</a></li>
+            <li><a href="#suppliers">Suppliers</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#exchange">Coffee Exchange</a></li>
+            <li><a href="#login" class="btn btn-primary" style="padding: 8px 20px;">Login</a></li>
+        </ul>
+    </nav>
+    
+    <!-- HOME PAGE -->
+    <section id="page-home" class="page">
+        <!-- Hero Section -->
+        <div class="hero">
+            <!-- 3D Floating Coffee Beans -->
+            <div class="coffee-bean-3d"></div>
+            <div class="coffee-bean-3d"></div>
+            <div class="coffee-bean-3d"></div>
+            <div class="coffee-bean-3d"></div>
+            
+            <div class="hero-content">
+                <h1 class="hero-title">The Digital Infrastructure of the Egyptian Coffee Market</h1>
+                <p class="hero-subtitle">Revolutionizing coffee trade with transparency, efficiency, and innovation</p>
+                <div class="hero-buttons">
+                    <a href="#marketplace" class="btn btn-primary btn-glow">Explore Marketplace</a>
+                    <a href="#exchange" class="btn btn-secondary">View Coffee Exchange</a>
+                    <a href="#join-supplier" class="btn btn-secondary">Join as Supplier</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Live Coffee Index -->
+        <div class="section" style="background: var(--bg-secondary);">
+            <div class="glass-card" style="max-width: 600px; margin: 0 auto; padding: 2rem; text-align: center;">
+                <h3 style="margin-bottom: 1rem; color: var(--text-secondary);">NOBLE COFFEE INDEX</h3>
+                <div class="noble-index" data-index>138.75</div>
+                <p style="color: var(--text-muted); margin-top: 0.5rem;">Real-time market indicator</p>
+            </div>
+        </div>
+        
+        <!-- Market Statistics -->
+        <div class="stats-section">
+            <h2 class="section-title">Market Statistics</h2>
+            <p class="section-subtitle">Powered by real-time data</p>
+            <div class="stats-grid">
+                <div class="glass-card stat-card">
+                    <div class="stat-number" data-counter="1250">0</div>
+                    <div class="stat-label">Verified Suppliers</div>
+                </div>
+                <div class="glass-card stat-card">
+                    <div class="stat-number" data-counter="45000">0</div>
+                    <div class="stat-label">Products Listed</div>
+                </div>
+                <div class="glass-card stat-card">
+                    <div class="stat-number" data-counter="890000">0</div>
+                    <div class="stat-label">Monthly Orders</div>
+                </div>
+                <div class="glass-card stat-card">
+                    <div class="stat-number" data-counter="27">0</div>
+                    <div class="stat-label">Governorates Covered</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Verified Suppliers Preview -->
+        <div class="section">
+            <h2 class="section-title">Verified Suppliers</h2>
+            <p class="section-subtitle">Trusted partners across Egypt</p>
+            <div id="suppliers-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto;">
+                <!-- Suppliers will be rendered by JavaScript -->
+            </div>
+            <div class="text-center" style="margin-top: 2rem;">
+                <a href="#suppliers" class="btn btn-secondary">View All Suppliers</a>
+            </div>
+        </div>
+        
+        <!-- Featured Products -->
+        <div class="section" style="background: var(--bg-secondary);">
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-subtitle">Premium selection from top suppliers</p>
+            <div id="products-container" class="marketplace-grid">
+                <!-- Products will be rendered by JavaScript -->
+            </div>
+            <div class="text-center" style="margin-top: 2rem;">
+                <a href="#marketplace" class="btn btn-primary btn-glow">Explore Full Marketplace</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- OUR STORY PAGE -->
+    <section id="page-story" class="page" style="display: none;">
+        <div class="section" style="max-width: 900px; margin: 0 auto;">
+            <h1 class="section-title">Our Story</h1>
+            <p class="section-subtitle">A Movement, Not Just a Marketplace</p>
+            
+            <div class="glass-card" style="padding: 3rem; margin-bottom: 2rem;">
+                <h2 style="margin-bottom: 1.5rem; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">The Challenge</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.8;">
+                    For decades, the Egyptian coffee market has operated in shadows. Suppliers struggled to find reliable buyers, traders couldn't verify product quality, and pricing remained opaque and inconsistent. The disconnect between coffee producers and the market created inefficiencies that cost millions and stifled growth.
+                </p>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.8;">
+                    Small-scale farmers and roasters lacked access to fair markets, while businesses couldn't source quality coffee with confidence. The absence of transparent pricing mechanisms meant that value was lost at every step of the supply chain.
+                </p>
+                
+                <h2 style="margin-bottom: 1.5rem; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-top: 3rem;">The Vision</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.8;">
+                    We envisioned a digital ecosystem where transparency isn't just a buzzword—it's the foundation. A platform where every kilogram of coffee can be traced, every price is visible, and every transaction builds trust. We dreamed of connecting Egypt's coffee community in ways previously impossible.
+                </p>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.8;">
+                    Noble Drip emerged from this vision—a revolutionary platform designed to organize, structure, and elevate the entire Egyptian coffee market. We're not building another e-commerce site; we're creating the digital infrastructure that the coffee industry has been waiting for.
+                </p>
+                
+                <h2 style="margin-bottom: 1.5rem; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-top: 3rem;">The Movement</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.8;">
+                    Today, Noble Drip stands as a testament to what's possible when technology meets tradition. We're empowering suppliers with tools to reach broader markets, giving buyers confidence in their purchases, and creating a fair, efficient marketplace that benefits everyone.
+                </p>
+                <p style="color: var(--text-secondary); line-height: 1.8;">
+                    This is more than business—it's a movement to transform Egypt's coffee industry into a modern, transparent, and thriving ecosystem. Join us in reshaping the future of coffee in Egypt.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ABOUT US PAGE -->
+    <section id="page-about" class="page" style="display: none;">
+        <div class="section" style="max-width: 1000px; margin: 0 auto;">
+            <h1 class="section-title">About Us</h1>
+            <p class="section-subtitle">Built on Trust, Powered by Innovation</p>
+            
+            <div class="glass-card" style="padding: 3rem; text-align: center;">
+                <h2 style="margin-bottom: 2rem; font-size: 2rem;">An Initiative by Albadry Institutions</h2>
+                
+                <div style="background: var(--bg-tertiary); border-radius: var(--radius-lg); padding: 3rem; margin: 2rem 0; min-height: 400px; display: flex; align-items: center; justify-content: center; border: 2px dashed var(--glass-border);">
+                    <div style="text-align: center; color: var(--text-muted);">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;">🏢</div>
+                        <p>Albadry Institutions Professional Image</p>
+                        <p style="font-size: 0.9rem;">Placeholder for official institutional image</p>
+                    </div>
+                </div>
+                
+                <p style="color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 2rem; line-height: 1.8;">
+                    Noble Drip is proudly created under Albadry Institutions, a leading organization committed to driving digital transformation across Egypt's business landscape. With decades of experience and a deep understanding of local markets, Albadry Institutions provides the foundation upon which Noble Drip stands.
+                </p>
+                
+                <div class="glass-card" style="padding: 2rem; margin-top: 2rem;">
+                    <h3 style="margin-bottom: 1rem; color: var(--primary-blue);">Learn More About Albadry Institutions</h3>
+                    <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                        <a href="#" class="btn btn-primary">Visit Official Website</a>
+                        <a href="#" class="btn btn-secondary">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- MARKETPLACE PAGE -->
+    <section id="page-marketplace" class="page" style="display: none;">
+        <div class="section">
+            <h1 class="section-title">Marketplace</h1>
+            <p class="section-subtitle">Premium Coffee Products from Verified Suppliers</p>
+            
+            <!-- Category Filter -->
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 3rem;">
+                <button class="btn btn-primary" onclick="Marketplace.renderProducts('all')">All Products</button>
+                <button class="btn btn-secondary" onclick="Marketplace.renderProducts('Green Coffee')">Green Coffee</button>
+                <button class="btn btn-secondary" onclick="Marketplace.renderProducts('Roasted Coffee')">Roasted Coffee</button>
+                <button class="btn btn-secondary" onclick="Marketplace.renderProducts('Specialty Green')">Specialty Green</button>
+                <button class="btn btn-secondary" onclick="Marketplace.renderProducts('Specialty Roasted')">Specialty Roasted</button>
+                <button class="btn btn-secondary" onclick="Marketplace.renderProducts('Espresso')">Espresso</button>
+                <button class="btn btn-secondary" onclick="Marketplace.renderProducts('Machines')">Machines & Equipment</button>
+                <button class="btn btn-secondary" onclick="Marketplace.renderProducts('Tools')">Coffee Tools</button>
+            </div>
+            
+            <!-- Products Grid -->
+            <div id="products-container" class="marketplace-grid">
+                <!-- Products will be rendered by JavaScript -->
+            </div>
+        </div>
+    </section>
+    
+    <!-- SUPPLIERS PAGE -->
+    <section id="page-suppliers" class="page" style="display: none;">
+        <div class="section">
+            <h1 class="section-title">Suppliers</h1>
+            <p class="section-subtitle">Verified Coffee Suppliers Across Egypt</p>
+            
+            <div id="suppliers-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem; max-width: 1400px; margin: 0 auto;">
+                <!-- Suppliers will be rendered by JavaScript -->
+            </div>
+        </div>
+    </section>
+    
+    <!-- COURSES PAGE -->
+    <section id="page-courses" class="page" style="display: none;">
+        <div class="section">
+            <h1 class="section-title">Coffee Courses</h1>
+            <p class="section-subtitle">Professional Training from Top Academies</p>
+            
+            <div id="courses-container" class="marketplace-grid">
+                <!-- Courses will be rendered by JavaScript -->
+            </div>
+        </div>
+    </section>
+    
+    <!-- COFFEE EXCHANGE PAGE -->
+    <section id="page-exchange" class="page" style="display: none;">
+        <div class="section">
+            <h1 class="section-title">Coffee Exchange</h1>
+            <p class="section-subtitle">Real-Time Market Prices & Trading Data</p>
+            
+            <div class="exchange-dashboard">
+                <!-- Exchange Header -->
+                <div class="exchange-header">
+                    <div class="noble-index">
+                        <span style="font-size: 1rem; display: block; margin-bottom: 0.5rem;">NOBLE INDEX</span>
+                        <span data-index>138.75</span>
+                    </div>
+                    <div style="text-align: right;">
+                        <p style="color: var(--text-muted);">Last Updated</p>
+                        <p style="color: var(--text-primary); font-weight: 600;" id="last-update">Just now</p>
+                    </div>
+                </div>
+                
+                <!-- Price Table -->
+                <div class="glass-card" style="padding: 2rem;">
+                    <table class="price-table">
+                        <thead>
+                            <tr>
+                                <th>Coffee Type</th>
+                                <th>Current Price (EGP/kg)</th>
+                                <th>Daily Change</th>
+                                <th>Weekly Change</th>
+                                <th>Monthly Change</th>
+                                <th>Trend</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Green Coffee</td>
+                                <td data-price="greenCoffee">EGP 85.50</td>
+                                <td class="price-change-up">+2.3%</td>
+                                <td class="price-change-up">+5.1%</td>
+                                <td class="price-change-down">-1.2%</td>
+                                <td>📈</td>
+                            </tr>
+                            <tr>
+                                <td>Roasted Coffee</td>
+                                <td data-price="roastedCoffee">EGP 120.00</td>
+                                <td class="price-change-down">-0.8%</td>
+                                <td class="price-change-up">+3.2%</td>
+                                <td class="price-change-up">+8.5%</td>
+                                <td>📊</td>
+                            </tr>
+                            <tr>
+                                <td>Specialty Green</td>
+                                <td data-price="specialtyGreen">EGP 150.00</td>
+                                <td class="price-change-up">+1.5%</td>
+                                <td class="price-change-up">+4.8%</td>
+                                <td class="price-change-up">+12.3%</td>
+                                <td>📈</td>
+                            </tr>
+                            <tr>
+                                <td>Specialty Roasted</td>
+                                <td data-price="specialtyRoasted">EGP 200.00</td>
+                                <td class="price-change-up">+0.5%</td>
+                                <td class="price-change-down">-2.1%</td>
+                                <td class="price-change-up">+6.7%</td>
+                                <td>📊</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <!-- Market Summary -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                    <div class="glass-card" style="padding: 2rem;">
+                        <h3 style="margin-bottom: 1rem; color: var(--primary-blue);">Market Sentiment</h3>
+                        <p style="font-size: 2rem; font-weight: 700; color: #10B981;">Bullish</p>
+                        <p style="color: var(--text-muted);">Based on 24h trading volume</p>
+                    </div>
+                    <div class="glass-card" style="padding: 2rem;">
+                        <h3 style="margin-bottom: 1rem; color: var(--primary-blue);">24h Volume</h3>
+                        <p style="font-size: 2rem; font-weight: 700;">12,450 kg</p>
+                        <p style="color: var(--text-muted);">Across all categories</p>
+                    </div>
+                    <div class="glass-card" style="padding: 2rem;">
+                        <h3 style="margin-bottom: 1rem; color: var(--primary-blue);">Active Traders</h3>
+                        <p style="font-size: 2rem; font-weight: 700;">342</p>
+                        <p style="color: var(--text-muted);">Currently online</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- JOIN AS SUPPLIER PAGE -->
+    <section id="page-join-supplier" class="page" style="display: none;">
+        <div class="section" style="max-width: 800px; margin: 0 auto;">
+            <h1 class="section-title">Join as Supplier</h1>
+            <p class="section-subtitle">Become Part of Egypt's Premier Coffee Marketplace</p>
+            
+            <div class="glass-card" style="padding: 3rem;">
+                <form id="supplier-form">
+                    <div class="form-group">
+                        <label class="form-label">Business Name</label>
+                        <input type="text" class="form-input" placeholder="Enter your business name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Governorate</label>
+                        <select class="form-input" required>
+                            <option value="">Select your governorate</option>
+                            <option value="cairo">Cairo</option>
+                            <option value="alexandria">Alexandria</option>
+                            <option value="giza">Giza</option>
+                            <option value="luxor">Luxor</option>
+                            <option value="aswan">Aswan</option>
+                            <option value="portsaid">Port Said</option>
+                            <option value="suez">Suez</option>
+                            <option value="ismailia">Ismailia</option>
+                            <option value="mansoura">Mansoura</option>
+                            <option value="tanta">Tanta</option>
+                            <option value="asyut">Asyut</option>
+                            <option value="fayyum">Fayyum</option>
+                            <option value="zagazig">Zagazig</option>
+                            <option value="ismailia">Ismailia</option>
+                            <option value="beni-suef">Beni Suef</option>
+                            <option value="qena">Qena</option>
+                            <option value="sohag">Sohag</option>
+                            <option value="minya">Minya</option>
+                            <option value="damietta">Damietta</option>
+                            <option value="dakahlia">Dakahlia</option>
+                            <option value="sharqia">Sharqia</option>
+                            <option value="beheira">Beheira</option>
+                            <option value="kafr-el-sheikh">Kafr El Sheikh</option>
+                            <option value="gharbia">Gharbia</option>
+                            <option value="monufia">Monufia</option>
+                            <option value="qalyubia">Qalyubia</option>
+                            <option value="matruh">Matruh</option>
+                            <option value="red-sea">Red Sea</option>
+                            <option value="new-valley">New Valley</option>
+                            <option value="north-sinai">North Sinai</option>
+                            <option value="south-sinai">South Sinai</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Primary Category</label>
+                        <select class="form-input" required>
+                            <option value="">Select your primary category</option>
+                            <option value="green-coffee">Green Coffee</option>
+                            <option value="roasted-coffee">Roasted Coffee</option>
+                            <option value="specialty-green">Specialty Green</option>
+                            <option value="specialty-roasted">Specialty Roasted</option>
+                            <option value="espresso">Espresso</option>
+                            <option value="machines">Machines & Equipment</option>
+                            <option value="tools">Coffee Tools</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Business Description</label>
+                        <textarea class="form-input form-textarea" placeholder="Tell us about your business..." required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Contact Email</label>
+                        <input type="email" class="form-input" placeholder="your@email.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" class="form-input" placeholder="+20 XXX XXX XXXX" required>
+                    </div>
+                    
+                    <div class="glass-card" style="padding: 1.5rem; margin-bottom: 2rem; background: var(--bg-tertiary);">
+                        <h4 style="margin-bottom: 1rem; color: var(--primary-blue);">Supplier Requirements</h4>
+                        <ul style="color: var(--text-secondary); line-height: 1.8;">
+                            <li>✓ Deposit 50 EGP to activate your account</li>
+                            <li>✓ Each supplier controls only one governorate</li>
+                            <li>✓ Free suppliers can upload 5 products in one category</li>
+                            <li>✓ Paid package suppliers get unlimited uploads</li>
+                            <li>✓ Commission is automatically deducted from wallet</li>
+                            <li>✓ Products are disabled when wallet balance reaches 0</li>
+                        </ul>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-glow" style="width: 100%;">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- LOGIN PAGE -->
+    <section id="page-login" class="page" style="display: none;">
+        <div class="section" style="max-width: 500px; margin: 0 auto;">
+            <h1 class="section-title">Login</h1>
+            <p class="section-subtitle">Access Your Account</p>
+            
+            <div class="glass-card" style="padding: 3rem;">
+                <form id="login-form">
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-input" placeholder="your@email.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-input" placeholder="••••••••" required>
+                    </div>
+                    
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                        <label style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-secondary);">
+                            <input type="checkbox"> Remember me
+                        </label>
+                        <a href="#" style="color: var(--primary-blue); text-decoration: none;">Forgot password?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-glow" style="width: 100%;">Login</button>
+                    
+                    <p style="text-align: center; margin-top: 1.5rem; color: var(--text-secondary);">
+                        Don't have an account? <a href="#register" style="color: var(--primary-blue);">Register</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- REGISTER PAGE -->
+    <section id="page-register" class="page" style="display: none;">
+        <div class="section" style="max-width: 500px; margin: 0 auto;">
+            <h1 class="section-title">Register</h1>
+            <p class="section-subtitle">Create Your Account</p>
+            
+            <div class="glass-card" style="padding: 3rem;">
+                <form id="register-form">
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-input" placeholder="Your full name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-input" placeholder="your@email.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" class="form-input" placeholder="+20 XXX XXX XXXX" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-input" placeholder="••••••••" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label">Confirm Password</label>
+                        <input type="password" class="form-input" placeholder="••••••••" required>
+                    </div>
+                    
+                    <label style="display: flex; align-items: flex-start; gap: 0.5rem; color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 0.9rem;">
+                        <input type="checkbox" required> I agree to the <a href="#" style="color: var(--primary-blue);">Terms of Service</a> and <a href="#" style="color: var(--primary-blue);">Privacy Policy</a>
+                    </label>
+                    
+                    <button type="submit" class="btn btn-primary btn-glow" style="width: 100%;">Create Account</button>
+                    
+                    <p style="text-align: center; margin-top: 1.5rem; color: var(--text-secondary);">
+                        Already have an account? <a href="#login" style="color: var(--primary-blue);">Login</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ADMIN DASHBOARD -->
+    <section id="page-admin" class="page" style="display: none;">
+        <div style="display: flex;">
+            <!-- Sidebar -->
+            <aside class="admin-sidebar">
+                <h2 style="margin-bottom: 2rem; text-align: center; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Admin Panel</h2>
+                <ul class="admin-nav">
+                    <li><a href="#" class="active">📊 Dashboard</a></li>
+                    <li><a href="#">👥 Suppliers</a></li>
+                    <li><a href="#">🛍️ Products</a></li>
+                    <li><a href="#">📦 Orders</a></li>
+                    <li><a href="#">💰 Wallet Management</a></li>
+                    <li><a href="#">☕ Coffee Exchange</a></li>
+                    <li><a href="#">🎫 Coupons</a></li>
+                    <li><a href="#">🔔 Notifications</a></li>
+                    <li><a href="#">👤 Users</a></li>
+                    <li><a href="#">🏛️ Governorates</a></li>
+                    <li><a href="#">⚙️ Settings</a></li>
+                    <li><a href="#">🔌 Integrations</a></li>
+                </ul>
+            </aside>
+            
+            <!-- Main Content -->
+            <main class="admin-main">
+                <h1 style="margin-bottom: 2rem;">Dashboard Overview</h1>
+                
+                <!-- Stats -->
+                <div id="admin-stats" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
+                    <!-- Stats will be rendered by JavaScript -->
+                </div>
+                
+                <!-- Quick Actions -->
+                <div class="admin-card">
+                    <h3 style="margin-bottom: 1.5rem;">Quick Actions</h3>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <button class="btn btn-primary">Approve Suppliers</button>
+                        <button class="btn btn-secondary">Update Prices</button>
+                        <button class="btn btn-secondary">Create Coupon</button>
+                        <button class="btn btn-secondary">Send Notification</button>
+                    </div>
+                </div>
+                
+                <!-- Recent Activity -->
+                <div class="admin-card">
+                    <h3 style="margin-bottom: 1.5rem;">Recent Activity</h3>
+                    <div style="color: var(--text-secondary);">
+                        <p style="padding: 0.5rem 0; border-bottom: 1px solid var(--glass-border);">📦 New order #12345 from Ahmed Mohamed</p>
+                        <p style="padding: 0.5rem 0; border-bottom: 1px solid var(--glass-border);">👤 New supplier application from Cairo Coffee Co.</p>
+                        <p style="padding: 0.5rem 0; border-bottom: 1px solid var(--glass-border);">💰 Wallet low balance alert for Supplier #45</p>
+                        <p style="padding: 0.5rem 0; border-bottom: 1px solid var(--glass-border);">📚 Course booking: Coffee Roasting Masterclass</p>
+                        <p style="padding: 0.5rem 0;">☕ Price update: Green Coffee +2.3%</p>
+                    </div>
+                </div>
+                
+                <!-- Integration Settings -->
+                <div class="admin-card">
+                    <h3 style="margin-bottom: 1.5rem;">Integration Settings</h3>
+                    
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                            <span>WhatsApp Automation</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </label>
+                        <input type="text" class="form-input" placeholder="WhatsApp API Key" value="wa_api_xxxxxxxxxxxx">
+                    </div>
+                    
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                            <span>Email Notifications</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </label>
+                        <input type="text" class="form-input" placeholder="Gmail SMTP Settings" value="smtp.gmail.com:587">
+                    </div>
+                    
+                    <div>
+                        <label style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                            <span>Price Alerts</span>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </label>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </section>
+    
+    <!-- Live Ticker -->
+    <div class="ticker-container">
+        <div class="ticker">
+            <div class="ticker-item">
+                <span>Green Coffee</span>
+                <span class="price-up">↑ EGP 85.50 (+2.3%)</span>
+            </div>
+            <div class="ticker-item">
+                <span>Roasted Coffee</span>
+                <span class="price-down">↓ EGP 120.00 (-0.8%)</span>
+            </div>
+            <div class="ticker-item">
+                <span>Specialty Green</span>
+                <span class="price-up">↑ EGP 150.00 (+1.5%)</span>
+            </div>
+            <div class="ticker-item">
+                <span>Specialty Roasted</span>
+                <span class="price-up">↑ EGP 200.00 (+0.5%)</span>
+            </div>
+            <div class="ticker-item">
+                <span>Noble Index</span>
+                <span class="price-up">↑ 138.75 (+1.2%)</span>
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div class="ticker-item">
+                <span>Green Coffee</span>
+                <span class="price-up">↑ EGP 85.50 (+2.3%)</span>
+            </div>
+            <div class="ticker-item">
+                <span>Roasted Coffee</span>
+                <span class="price-down">↓ EGP 120.00 (-0.8%)</span>
+            </div>
+            <div class="ticker-item">
+                <span>Specialty Green</span>
+                <span class="price-up">↑ EGP 150.00 (+1.5%)</span>
+            </div>
+            <div class="ticker-item">
+                <span>Specialty Roasted</span>
+                <span class="price-up">↑ EGP 200.00 (+0.5%)</span>
+            </div>
+            <div class="ticker-item">
+                <span>Noble Index</span>
+                <span class="price-up">↑ 138.75 (+1.2%)</span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Noble Drip</h3>
+                <p style="color: var(--text-secondary);">The Digital Infrastructure of the Egyptian Coffee Market</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#marketplace">Marketplace</a>
+                <a href="#suppliers">Suppliers</a>
+                <a href="#courses">Courses</a>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <a href="#about">About Us</a>
+                <a href="#story">Our Story</a>
+                <a href="#contact">Contact</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <a href="#terms">Terms of Service</a>
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#cookies">Cookie Policy</a>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 2rem; color: var(--text-muted);">
+            <p>&copy; 2026 Noble Drip. An initiative by Albadry Institutions. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="js/app.js"></script>
+    
+    <!-- Routing Script -->
+    <script>
+        // Simple hash-based routing
+        window.addEventListener('hashchange', () => {
+            const hash = window.location.hash.slice(1) || 'home';
+            const targetPage = document.getElementById(`page-${hash}`);
+            
+            if (targetPage) {
+                document.querySelectorAll('.page').forEach(page => {
+                    page.style.display = 'none';
+                });
+                targetPage.style.display = 'block';
+                window.scrollTo(0, 0);
+            }
+        });
+        
+        // Handle initial load
+        const initialHash = window.location.hash.slice(1) || 'home';
+        const initialPage = document.getElementById(`page-${initialHash}`);
+        if (initialPage) {
+            document.querySelectorAll('.page').forEach(page => {
+                page.style.display = 'none';
+            });
+            initialPage.style.display = 'block';
+        }
+    </script>
+</body>
+</html>
